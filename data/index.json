@@ -12,10 +12,27 @@
    ],
    "firstDate": "2026-08-31",
    "lastDate": "2026-12-13",
-   "fetchedAt": "2026-11-28T12:49:14Z",
+   "fetchedAt": "2026-11-29T13:03:23Z",
    "classes": 884,
-   "roomBookings": 4851,
-   "unexpectedUnits": 0
+   "roomBookings": 5373,
+   "unexpectedUnits": 1
+  },
+  {
+   "file": "timetable-2026-27-S2.json",
+   "semester": 2,
+   "academicYear": "2026/2027",
+   "label": "Semester 2 2026/27",
+   "units": [
+    "S2",
+    "T3",
+    "T4"
+   ],
+   "firstDate": "2027-02-01",
+   "lastDate": "2027-04-18",
+   "fetchedAt": "2026-11-29T13:03:56Z",
+   "classes": 710,
+   "roomBookings": 2004,
+   "unexpectedUnits": 1
   }
  ]
 }
