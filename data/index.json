@@ -12,10 +12,10 @@
    ],
    "firstDate": "2026-08-31",
    "lastDate": "2027-02-07",
-   "fetchedAt": "2026-12-04T05:02:59Z",
-   "classes": 890,
-   "roomBookings": 5424,
-   "unexpectedUnits": 4
+   "fetchedAt": "2026-12-05T13:03:46Z",
+   "classes": 892,
+   "roomBookings": 5428,
+   "unexpectedUnits": 10
   },
   {
    "file": "timetable-2026-27-S2.json",
@@ -29,10 +29,10 @@
    ],
    "firstDate": "2027-02-01",
    "lastDate": "2027-04-18",
-   "fetchedAt": "2026-12-04T05:03:38Z",
-   "classes": 712,
+   "fetchedAt": "2026-12-05T13:04:29Z",
+   "classes": 729,
    "roomBookings": 2033,
-   "unexpectedUnits": 6
+   "unexpectedUnits": 18
   }
  ]
 }
