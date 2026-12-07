@@ -12,10 +12,10 @@
    ],
    "firstDate": "2026-08-31",
    "lastDate": "2027-02-07",
-   "fetchedAt": "2026-12-07T10:46:01Z",
+   "fetchedAt": "2026-12-07T12:26:42Z",
    "classes": 892,
-   "roomBookings": 5433,
-   "unexpectedUnits": 10
+   "roomBookings": 5439,
+   "unexpectedUnits": 0
   },
   {
    "file": "timetable-2026-27-S2.json",
