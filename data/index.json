@@ -12,7 +12,7 @@
    ],
    "firstDate": "2026-08-31",
    "lastDate": "2026-12-13",
-   "fetchedAt": "2026-12-24T11:16:10Z",
+   "fetchedAt": "2026-12-25T11:25:00Z",
    "classes": 893,
    "roomBookings": 6822,
    "unexpectedUnits": 0
@@ -29,7 +29,7 @@
    ],
    "firstDate": "2027-02-01",
    "lastDate": "2027-05-23",
-   "fetchedAt": "2026-12-24T11:17:26Z",
+   "fetchedAt": "2026-12-25T11:26:08Z",
    "classes": 774,
    "roomBookings": 2130,
    "unexpectedUnits": 0
